@@ -1,0 +1,474 @@
+{
+ "navTitle": {
+  "zh": "数据库",
+  "en": "SQL Databases"
+ },
+ "tabTitle": {
+  "zh": "数据库",
+  "en": "SQL"
+ },
+ "pageTitle": {
+  "zh": "数据库",
+  "en": "SQL Databases"
+ },
+ "pageSubtitle": {
+  "zh": "管理 SQLite / MySQL / PostgreSQL 连接、一键测试连通性并配置只读与脱敏护栏，保存后立即生效。",
+  "en": "Manage SQLite, MySQL, and PostgreSQL connections, test connectivity, and configure safety guardrails live."
+ },
+ "bundleSummary": {
+  "zh": "管理 SQLite / MySQL / PostgreSQL 连接、连通性测试与只读/脱敏护栏",
+  "en": "Manage SQLite, MySQL, and PostgreSQL connections, connectivity tests, and safety guardrails"
+ },
+ "refresh": {
+  "zh": "刷新",
+  "en": "Refresh"
+ },
+ "refreshing": {
+  "zh": "刷新中…",
+  "en": "Refreshing…"
+ },
+ "addConnection": {
+  "zh": "添加连接",
+  "en": "Add connection"
+ },
+ "loading": {
+  "zh": "正在读取数据库配置…",
+  "en": "Loading database settings…"
+ },
+ "retry": {
+  "zh": "重新加载",
+  "en": "Retry"
+ },
+ "dismiss": {
+  "zh": "关闭",
+  "en": "Dismiss"
+ },
+ "readonlyBanner": {
+  "zh": "当前配置为只读，无法在此页面保存更改。你仍可查看连接信息并测试连通性。",
+  "en": "Settings are currently read-only. You can still inspect connections and test connectivity."
+ },
+ "memoryBanner": {
+  "zh": "当前使用内置 :memory: 临时内存库，点击下方「添加连接」配置自己的 SQLite / MySQL / PostgreSQL。",
+  "en": "Currently using the built-in :memory: temporary database. Click \"Add connection\" below to configure your own SQLite, MySQL, or PostgreSQL database."
+ },
+ "connectionsHeading": {
+  "zh": "数据库连接",
+  "en": "Database Connections"
+ },
+ "connectionsCount": {
+  "zh": "个连接",
+  "en": "connections"
+ },
+ "connectionCountOne": {
+  "zh": "1 个连接",
+  "en": "1 connection"
+ },
+ "emptyTitle": {
+  "zh": "尚未配置外部数据库",
+  "en": "No external databases configured"
+ },
+ "emptyHint": {
+  "zh": "点击「添加连接」配置本地 SQLite 文件，或连接 MySQL / PostgreSQL 数据库（支持直接粘贴连接 URI）。",
+  "en": "Click \"Add connection\" to add a local SQLite file or connect to MySQL / PostgreSQL (connection URIs supported)."
+ },
+ "badgeReadOnly": {
+  "zh": "只读",
+  "en": "Read-only"
+ },
+ "badgeSsl": {
+  "zh": "SSL",
+  "en": "SSL"
+ },
+ "badgePwdSaved": {
+  "zh": "密码已保存",
+  "en": "Password saved"
+ },
+ "badgePwdEnv": {
+  "zh": "环境变量密码",
+  "en": "Env password"
+ },
+ "badgeMemory": {
+  "zh": "临时内存库",
+  "en": "Temporary :memory:"
+ },
+ "btnTest": {
+  "zh": "测试连接",
+  "en": "Test"
+ },
+ "btnTesting": {
+  "zh": "测试中…",
+  "en": "Testing…"
+ },
+ "btnEdit": {
+  "zh": "编辑",
+  "en": "Edit"
+ },
+ "btnDelete": {
+  "zh": "删除",
+  "en": "Delete"
+ },
+ "btnConfirmDelete": {
+  "zh": "确认删除",
+  "en": "Confirm delete"
+ },
+ "btnCancel": {
+  "zh": "取消",
+  "en": "Cancel"
+ },
+ "deletePrompt": {
+  "zh": "确定删除连接",
+  "en": "Remove connection"
+ },
+ "testOk": {
+  "zh": "连接成功",
+  "en": "Connected"
+ },
+ "testFailed": {
+  "zh": "连接失败",
+  "en": "Connection failed"
+ },
+ "tablesUnit": {
+  "zh": "张表",
+  "en": "tables"
+ },
+ "tableUnitOne": {
+  "zh": "1 张表",
+  "en": "1 table"
+ },
+ "formAddTitle": {
+  "zh": "添加数据库连接",
+  "en": "Add database connection"
+ },
+ "formEditTitle": {
+  "zh": "编辑连接",
+  "en": "Edit connection"
+ },
+ "fieldName": {
+  "zh": "连接名称",
+  "en": "Connection name"
+ },
+ "fieldNamePlaceholder": {
+  "zh": "例如：local、prod、analytics",
+  "en": "e.g. local, prod, analytics"
+ },
+ "fieldEngine": {
+  "zh": "数据库引擎",
+  "en": "Engine"
+ },
+ "fieldUrl": {
+  "zh": "连接 URI（可选）",
+  "en": "Connection URI (optional)"
+ },
+ "fieldUrlPlaceholderSqlite": {
+  "zh": "sqlite:///E:/data/app.db（也可仅填下方文件路径）",
+  "en": "sqlite:///path/to/app.db (or use File path below)"
+ },
+ "fieldUrlPlaceholderMysql": {
+  "zh": "mysql://user:pass@127.0.0.1:3306/app?sslmode=require",
+  "en": "mysql://user:pass@127.0.0.1:3306/app?sslmode=require"
+ },
+ "fieldUrlPlaceholderPg": {
+  "zh": "postgres://user:pass@db.example.com:5432/app?sslmode=verify-full",
+  "en": "postgres://user:pass@db.example.com:5432/app?sslmode=verify-full"
+ },
+ "fieldUrlHint": {
+  "zh": "可直接粘贴云库连接串（支持 ?sslmode=）；同时填写下方独立字段时以独立字段为准。",
+  "en": "Paste a full connection URI (supports ?sslmode=). Explicit fields below take precedence over URI parts."
+ },
+ "fieldFile": {
+  "zh": "SQLite 文件路径",
+  "en": "SQLite file path"
+ },
+ "fieldFilePlaceholder": {
+  "zh": "E:\\\\data\\\\app.db 或 :memory:",
+  "en": "/path/to/app.db or :memory:"
+ },
+ "fieldHost": {
+  "zh": "主机地址 (Host)",
+  "en": "Host"
+ },
+ "fieldHostPlaceholder": {
+  "zh": "127.0.0.1 或 db.example.com",
+  "en": "127.0.0.1 or db.example.com"
+ },
+ "fieldPort": {
+  "zh": "端口 (Port)",
+  "en": "Port"
+ },
+ "fieldDatabase": {
+  "zh": "数据库名 (Database)",
+  "en": "Database"
+ },
+ "fieldDatabasePlaceholder": {
+  "zh": "app",
+  "en": "app"
+ },
+ "fieldUser": {
+  "zh": "用户名 (User)",
+  "en": "Username"
+ },
+ "fieldUserPlaceholder": {
+  "zh": "readonly_user",
+  "en": "readonly_user"
+ },
+ "fieldPassword": {
+  "zh": "密码 (Password)",
+  "en": "Password"
+ },
+ "pwdPlaceholderKeep": {
+  "zh": "留空保留已存密码",
+  "en": "Leave blank to keep saved password"
+ },
+ "pwdPlaceholderEnv": {
+  "zh": "当前由环境变量提供（填写将覆盖）",
+  "en": "Provided by env var (enter to override)"
+ },
+ "pwdPlaceholderNew": {
+  "zh": "可选（推荐通过环境变量提供）",
+  "en": "Optional (env var recommended)"
+ },
+ "clearPasswordLabel": {
+  "zh": "清除已存密码",
+  "en": "Clear saved password"
+ },
+ "pwdEnvHintPrefix": {
+  "zh": "也可设置环境变量",
+  "en": "Or set environment variable"
+ },
+ "pwdEnvHintSuffix": {
+  "zh": "，无需把密码写入配置。",
+  "en": " instead of storing it in config."
+ },
+ "fieldSsl": {
+  "zh": "TLS / SSL 模式",
+  "en": "TLS / SSL mode"
+ },
+ "sslDefault": {
+  "zh": "默认 / 关闭",
+  "en": "Default / Off"
+ },
+ "sslDisable": {
+  "zh": "disable（禁用 TLS）",
+  "en": "disable (no TLS)"
+ },
+ "sslAllow": {
+  "zh": "allow（允许非加密）",
+  "en": "allow (prefer non-TLS)"
+ },
+ "sslPrefer": {
+  "zh": "prefer（优先加密）",
+  "en": "prefer (TLS if available)"
+ },
+ "sslRequire": {
+  "zh": "require（强制加密）",
+  "en": "require (TLS required)"
+ },
+ "sslVerifyCa": {
+  "zh": "verify-ca（校验 CA 证书）",
+  "en": "verify-ca (verify CA cert)"
+ },
+ "sslVerifyFull": {
+  "zh": "verify-full（校验 CA 与主机名）",
+  "en": "verify-full (verify CA & host)"
+ },
+ "sslTrue": {
+  "zh": "启用 TLS (true)",
+  "en": "Enabled (true)"
+ },
+ "sslCustom": {
+  "zh": "自定义 TLS 对象（CA / rejectUnauthorized）",
+  "en": "Custom TLS object (CA / rejectUnauthorized)"
+ },
+ "sslRejectUnauthorized": {
+  "zh": "校验证书合法性 (rejectUnauthorized)",
+  "en": "Verify server certificate (rejectUnauthorized)"
+ },
+ "sslCaLabel": {
+  "zh": "CA 证书路径或 PEM 原文（可选）",
+  "en": "CA certificate path or PEM text (optional)"
+ },
+ "sslCaPlaceholder": {
+  "zh": "/path/to/ca.pem 或 -----BEGIN CERTIFICATE-----",
+  "en": "/path/to/ca.pem or -----BEGIN CERTIFICATE-----"
+ },
+ "fieldConnReadOnly": {
+  "zh": "仅限只读查询（禁用此连接的 sql_exec）",
+  "en": "Read-only connection (disable sql_exec on this connection)"
+ },
+ "btnTestDraft": {
+  "zh": "测试草稿连接",
+  "en": "Test draft"
+ },
+ "btnSaveConn": {
+  "zh": "保存连接",
+  "en": "Save connection"
+ },
+ "btnSaving": {
+  "zh": "正在保存…",
+  "en": "Saving…"
+ },
+ "guardrailsHeading": {
+  "zh": "安全护栏",
+  "en": "Safety Guardrails"
+ },
+ "guardrailsSubtitle": {
+  "zh": "控制全局只读锁、写操作审批、查询行数/超时上限与敏感列脱敏，保存后热更新生效。",
+  "en": "Control global read-only lock, write approval, row and timeout limits, and sensitive column masking live."
+ },
+ "grReadOnly": {
+  "zh": "全局只读模式",
+  "en": "Global read-only mode"
+ },
+ "grReadOnlyDesc": {
+  "zh": "开启后禁用所有连接的 sql_exec 写操作（适合纯只读分析场景）。",
+  "en": "Disable sql_exec write operations across every connection."
+ },
+ "grWriteApproval": {
+  "zh": "写操作审批门",
+  "en": "Write approval gate"
+ },
+ "grWriteApprovalDesc": {
+  "zh": "执行写入或 DDL 前弹出审批卡并标注高危语句（DROP / TRUNCATE / 无 WHERE 更新删除）。",
+  "en": "Require interactive approval with risk warnings before writes or DDL."
+ },
+ "grWriteApprovalWarn": {
+  "zh": "当前允许不经审批直接执行写操作，请确认仅在受控测试环境使用。",
+  "en": "Writes can run without approval while both global read-only and write approval are off."
+ },
+ "grMaxRows": {
+  "zh": "单次最大行数",
+  "en": "Max rows per query"
+ },
+ "grMaxRowsHint": {
+  "zh": "范围 1–10000（默认 1000）",
+  "en": "Range 1–10000 (default 1000)"
+ },
+ "grQueryTimeout": {
+  "zh": "查询超时 (ms)",
+  "en": "Query timeout (ms)"
+ },
+ "grQueryTimeoutHint": {
+  "zh": "范围 5000–600000（默认 60000）",
+  "en": "Range 5000–600000 (default 60000)"
+ },
+ "grExecTimeout": {
+  "zh": "写操作超时 (ms)",
+  "en": "Write timeout (ms)"
+ },
+ "grExecTimeoutHint": {
+  "zh": "范围 5000–600000（默认 120000）",
+  "en": "Range 5000–600000 (default 120000)"
+ },
+ "grRedactMode": {
+  "zh": "敏感列脱敏 (redactColumns)",
+  "en": "Sensitive column redaction"
+ },
+ "grRedactOff": {
+  "zh": "关闭",
+  "en": "Off"
+ },
+ "grRedactBuiltin": {
+  "zh": "启用内置 12 条敏感列规则",
+  "en": "Enable built-in 12 sensitive column rules"
+ },
+ "grRedactCustom": {
+  "zh": "自定义列名或 /正则/",
+  "en": "Custom column substrings or /regex/"
+ },
+ "grRedactBuiltinHint": {
+  "zh": "内置匹配列名：",
+  "en": "Built-in column substrings: "
+ },
+ "grRedactCustomLabel": {
+  "zh": "脱敏规则（每行一条）",
+  "en": "Redaction patterns (one per line)"
+ },
+ "grRedactCustomPlaceholder": {
+  "zh": "phone\\nid_card\\n/^secret_/i",
+  "en": "phone\\nssn\\n/^secret_/i"
+ },
+ "grRedactCustomHint": {
+  "zh": "普通文本按列名不区分大小写子串匹配；/pattern/ 或 /pattern/iu 按正则匹配。命中单元格显示为 [REDACTED]。",
+  "en": "Plain text matches column names case-insensitively; /pattern/ or /pattern/iu uses RegExp. Matched non-null cells display as [REDACTED]."
+ },
+ "unsavedBadge": {
+  "zh": "有未保存更改",
+  "en": "Unsaved changes"
+ },
+ "btnReset": {
+  "zh": "还原",
+  "en": "Reset"
+ },
+ "btnSaveGuardrails": {
+  "zh": "保存安全设置",
+  "en": "Save guardrails"
+ },
+ "noticeConnSaved": {
+  "zh": "连接已保存并即时生效。",
+  "en": "Connection saved and applied live."
+ },
+ "noticeConnRemoved": {
+  "zh": "连接已删除。",
+  "en": "Connection removed."
+ },
+ "noticeGuardrailsSaved": {
+  "zh": "安全护栏设置已保存并即时生效。",
+  "en": "Safety guardrails saved and applied live."
+ },
+ "errLoad": {
+  "zh": "无法读取数据库设置。请确认 DSH 正在运行后重试。",
+  "en": "Unable to load database settings. Make sure DSH is running and retry."
+ },
+ "errSession": {
+  "zh": "DSH 会话已失效，请刷新页面后重试。",
+  "en": "DSH session expired. Reload the page and retry."
+ },
+ "errReadonly": {
+  "zh": "当前配置为只读，无法保存修改。",
+  "en": "Settings are read-only and cannot be modified."
+ },
+ "errConflict": {
+  "zh": "配置已被其他窗口修改，请刷新最新配置后再保存。",
+  "en": "Settings changed elsewhere. Refresh to load the latest revision before saving."
+ },
+ "errNotFound": {
+  "zh": "未找到该连接，请刷新列表。",
+  "en": "Connection not found. Refresh the list."
+ },
+ "errRequestFailed": {
+  "zh": "操作失败，请稍后重试。",
+  "en": "Request failed. Please try again."
+ },
+ "errNameRequired": {
+  "zh": "请填写连接名称。",
+  "en": "Enter a connection name."
+ },
+ "errSqliteTarget": {
+  "zh": "请填写 SQLite 文件路径（如 :memory:）或连接 URI。",
+  "en": "Enter a SQLite file path (e.g. :memory:) or connection URI."
+ },
+ "errRemoteTarget": {
+  "zh": "请填写连接 URI，或提供数据库名与主机信息。",
+  "en": "Enter a connection URI, or provide host and database details."
+ },
+ "errPortRange": {
+  "zh": "端口必须是 1–65535 之间的整数。",
+  "en": "Port must be an integer between 1 and 65535."
+ },
+ "errMaxRowsRange": {
+  "zh": "最大行数必须是 1–10000 之间的整数。",
+  "en": "Max rows must be an integer between 1 and 10000."
+ },
+ "errQueryTimeoutRange": {
+  "zh": "查询超时必须是 5000–600000 之间的整数（毫秒）。",
+  "en": "Query timeout must be an integer between 5000 and 600000 ms."
+ },
+ "errExecTimeoutRange": {
+  "zh": "写操作超时必须是 5000–600000 之间的整数（毫秒）。",
+  "en": "Write timeout must be an integer between 5000 and 600000 ms."
+ },
+ "errRedactCustomEmpty": {
+  "zh": "自定义脱敏模式至少需要填写一条规则，或切换为「关闭」。",
+  "en": "Enter at least one pattern for custom redaction, or switch to Off."
+ }
+}

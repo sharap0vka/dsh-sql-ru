@@ -1,0 +1,1500 @@
+{
+ "file": "client.js",
+ "unique": 249,
+ "items": [
+  {
+   "value": "宿主暂时无法热卸载旧版（通常因本轮刚更新过其他共用底层依赖的插件，内存路径待刷新；或同时启用了包含此组件的组合包）：直接手动重启一次 DSH 即可继续更新，无需逐个停用插件。",
+   "kind": "single",
+   "count": 1,
+   "first": 40614
+  },
+  {
+   "value": "你正在主动启用自动安装。只处理通过当前 DSH 与 Node 兼容性校验的稳定版本（含功能小版本与补丁，跨主版本仍需手动确认）；有任务、未保存修改、未知窗口或等待重启时暂停。",
+   "kind": "single",
+   "count": 1,
+   "first": 60214
+  },
+  {
+   "value": "普通文本按列名不区分大小写子串匹配；/pattern/ 或 /pattern/iu 按正则匹配。命中单元格显示为 [REDACTED]。",
+   "kind": "single",
+   "count": 1,
+   "first": 89394
+  },
+  {
+   "value": "更新偏好文件无法读取，自动安装已关闭。请检查当前 profile 的 stardustlc-plugin-updates.json。",
+   "kind": "single",
+   "count": 1,
+   "first": 39312
+  },
+  {
+   "value": "当前使用内置 :memory: 临时内存库，点击下方「添加连接」配置自己的 SQLite / MySQL / PostgreSQL。",
+   "kind": "single",
+   "count": 1,
+   "first": 82816
+  },
+  {
+   "value": "只清除超过 45 秒未回应的其他窗口记录。请先确认它们已经关闭；仍在使用的窗口请保存修改并刷新。当前或仍在回应的窗口保护会保留。",
+   "kind": "single",
+   "count": 1,
+   "first": 58824
+  },
+  {
+   "value": "点击「添加连接」配置本地 SQLite 文件，或连接 MySQL / PostgreSQL 数据库（支持直接粘贴连接 URI）。",
+   "kind": "single",
+   "count": 1,
+   "first": 83312
+  },
+  {
+   "value": "默认关闭。明确开启后，仅在空闲且无未保存修改时热更新兼容稳定版（含功能小版本与补丁，不含跨主版本）。其他插件的开关不变。",
+   "kind": "single",
+   "count": 1,
+   "first": 71415
+  },
+  {
+   "value": "管理 SQLite / MySQL / PostgreSQL 连接、一键测试连通性并配置只读与脱敏护栏，保存后立即生效。",
+   "kind": "single",
+   "count": 1,
+   "first": 81966
+  },
+  {
+   "value": "执行写入或 DDL 前弹出审批卡并标注高危语句（DROP / TRUNCATE / 无 WHERE 更新删除）。",
+   "kind": "single",
+   "count": 1,
+   "first": 88048
+  },
+  {
+   "value": "已有插件更新等待手动重启后生效；空闲自动热更新已暂停，建议先重启一次 DSH 再继续更新其他共用依赖的插件。",
+   "kind": "single",
+   "count": 1,
+   "first": 74779
+  },
+  {
+   "value": "有窗口已断开，无法确认是否还有未保存修改。仍在使用的窗口请先保存并刷新；已关闭的窗口可以手动重新确认。",
+   "kind": "single",
+   "count": 1,
+   "first": 69242
+  },
+  {
+   "value": "管理 SQLite / MySQL / PostgreSQL 连接、连通性测试与只读/脱敏护栏",
+   "kind": "single",
+   "count": 1,
+   "first": 82188
+  },
+  {
+   "value": "新版已就绪；因多个独立插件共用底层依赖，请先手动重启一次 DSH 生效后再继续更新其他插件。",
+   "kind": "single",
+   "count": 1,
+   "first": 68437
+  },
+  {
+   "value": "还有窗口状态未确认，或旧版插件尚未提供状态保护。请刷新相关窗口，必要时先手动更新旧版插件。",
+   "kind": "single",
+   "count": 1,
+   "first": 38159
+  },
+  {
+   "value": "Harness 会热更新并重新加载；需要手动重启时，更新区会显示宿主结果，停用状态会保留。",
+   "kind": "single",
+   "count": 1,
+   "first": 61554
+  },
+  {
+   "value": "/path/to/ca.pem 或 -----BEGIN CERTIFICATE-----",
+   "kind": "single",
+   "count": 1,
+   "first": 87117
+  },
+  {
+   "value": "可直接粘贴云库连接串（支持 ?sslmode=）；同时填写下方独立字段时以独立字段为准。",
+   "kind": "single",
+   "count": 1,
+   "first": 85019
+  },
+  {
+   "value": "此处设置作用于 Suite 整包（包含 18 个组件）。独立安装的其他插件不受影响。",
+   "kind": "single",
+   "count": 1,
+   "first": 60023
+  },
+  {
+   "value": "此处操作的是 Suite 整包，包含 18 个组件。独立安装的其他插件不受影响。",
+   "kind": "single",
+   "count": 1,
+   "first": 61210
+  },
+  {
+   "value": "上次安装未确认或恢复失败。请在官方插件管理中检查并修复，之后手动重启 DSH。",
+   "kind": "single",
+   "count": 1,
+   "first": 38730
+  },
+  {
+   "value": "支持热更新时原地重载，不会自动重启 DSH；其他插件不会跟着开启，可随时关闭。",
+   "kind": "single",
+   "count": 1,
+   "first": 60598
+  },
+  {
+   "value": "控制全局只读锁、写操作审批、查询行数/超时上限与敏感列脱敏，保存后热更新生效。",
+   "kind": "single",
+   "count": 1,
+   "first": 87579
+  },
+  {
+   "value": "发现更新的发布版本（或发布信息已更新），已刷新至最新状态，请再次确认安装。",
+   "kind": "single",
+   "count": 1,
+   "first": 39015
+  },
+  {
+   "value": "sqlite:///E:/data/app.db（也可仅填下方文件路径）",
+   "kind": "single",
+   "count": 1,
+   "first": 84582
+  },
+  {
+   "value": "宿主包管理器未能完成操作，可在原生「插件」详情页点击更新查看完整日志。",
+   "kind": "single",
+   "count": 1,
+   "first": 42438
+  },
+  {
+   "value": "默认开启，每 6 小时最多一次。只影响这个安装包，关闭后仍可手动检查。",
+   "kind": "single",
+   "count": 1,
+   "first": 70803
+  },
+  {
+   "value": "★ 觉得好用？在 GitHub 给 dsh-suite 点个 Star",
+   "kind": "single",
+   "count": 1,
+   "first": 72550
+  },
+  {
+   "value": "当前配置为只读，无法在此页面保存更改。你仍可查看连接信息并测试连通性。",
+   "kind": "single",
+   "count": 1,
+   "first": 82636
+  },
+  {
+   "value": "自定义 TLS 对象（CA / rejectUnauthorized）",
+   "kind": "single",
+   "count": 1,
+   "first": 86803
+  },
+  {
+   "value": "开启后禁用所有连接的 sql_exec 写操作（适合纯只读分析场景）。",
+   "kind": "single",
+   "count": 1,
+   "first": 87835
+  },
+  {
+   "value": "请填写 SQLite 文件路径（如 :memory:）或连接 URI。",
+   "kind": "single",
+   "count": 1,
+   "first": 90704
+  },
+  {
+   "value": "已推迟 Suite 提醒和自动安装 24 小时，仍可手动更新。",
+   "kind": "single",
+   "count": 1,
+   "first": 78608
+  },
+  {
+   "value": "写操作超时必须是 5000–600000 之间的整数（毫秒）。",
+   "kind": "single",
+   "count": 1,
+   "first": 91277
+  },
+  {
+   "value": "当前允许不经审批直接执行写操作，请确认仅在受控测试环境使用。",
+   "kind": "single",
+   "count": 1,
+   "first": 88235
+  },
+  {
+   "value": "查询超时必须是 5000–600000 之间的整数（毫秒）。",
+   "kind": "single",
+   "count": 1,
+   "first": 91150
+  },
+  {
+   "value": "该包已在当前配置中，请刷新或重启 DSH 后查看当前版本。",
+   "kind": "single",
+   "count": 1,
+   "first": 41006
+  },
+  {
+   "value": "当前配置未启用热重载，需关闭 DSH 后再通过命令行更新。",
+   "kind": "single",
+   "count": 1,
+   "first": 41288
+  },
+  {
+   "value": "未检测到可用的 pnpm，请在环境或宿主插件设置中检查。",
+   "kind": "single",
+   "count": 1,
+   "first": 42326
+  },
+  {
+   "value": "校验证书合法性 (rejectUnauthorized)",
+   "kind": "single",
+   "count": 1,
+   "first": 86920
+  },
+  {
+   "value": "这个插件随 Suite 安装，通过 Suite 更新。",
+   "kind": "single",
+   "count": 1,
+   "first": 39781
+  },
+  {
+   "value": "宿主装入的版本与目标不同。请重新检查版本和软件源策略。",
+   "kind": "single",
+   "count": 1,
+   "first": 40011
+  },
+  {
+   "value": "宿主装入的包或版本与目标不同。请检查版本和软件源策略。",
+   "kind": "single",
+   "count": 1,
+   "first": 40162
+  },
+  {
+   "value": "已有插件更新等待手动重启后生效；空闲自动热更新已暂停。",
+   "kind": "single",
+   "count": 1,
+   "first": 78062
+  },
+  {
+   "value": "自定义脱敏模式至少需要填写一条规则，或切换为「关闭」。",
+   "kind": "single",
+   "count": 1,
+   "first": 91406
+  },
+  {
+   "value": "更新服务需要重启后继续。请在方便时手动重启 DSH。",
+   "kind": "single",
+   "count": 1,
+   "first": 38596
+  },
+  {
+   "value": "无权写入当前 profile 目录，请检查文件权限。",
+   "kind": "single",
+   "count": 1,
+   "first": 42211
+  },
+  {
+   "value": "操作未完成，请刷新后重试。DSH 不会因此自动重启。",
+   "kind": "single",
+   "count": 1,
+   "first": 42602
+  },
+  {
+   "value": "127.0.0.1 或 db.example.com",
+   "kind": "single",
+   "count": 1,
+   "first": 85408
+  },
+  {
+   "value": "无法读取数据库设置。请确认 DSH 正在运行后重试。",
+   "kind": "single",
+   "count": 1,
+   "first": 90038
+  },
+  {
+   "value": "构建脚本等待批准。请查看原生插件管理中的安装提示。",
+   "kind": "single",
+   "count": 1,
+   "first": 40470
+  },
+  {
+   "value": "E:\\data\\app.db 或 :memory:",
+   "kind": "single",
+   "count": 1,
+   "first": 85274
+  },
+  {
+   "value": "范围 5000–600000（默认 120000）",
+   "kind": "single",
+   "count": 1,
+   "first": 88743
+  },
+  {
+   "value": "本地源码、Git 等安装，请通过原安装方式更新。",
+   "kind": "single",
+   "count": 1,
+   "first": 39632
+  },
+  {
+   "value": "尚未确认新版已加载，请在插件详情中检查当前版本。",
+   "kind": "single",
+   "count": 1,
+   "first": 40326
+  },
+  {
+   "value": "此插件尚未安装或已从当前 profile 移除。",
+   "kind": "single",
+   "count": 1,
+   "first": 55537
+  },
+  {
+   "value": "了解 dsh-suite（18 合 1 组合包）",
+   "kind": "single",
+   "count": 1,
+   "first": 73117
+  },
+  {
+   "value": "范围 5000–600000（默认 60000）",
+   "kind": "single",
+   "count": 1,
+   "first": 88592
+  },
+  {
+   "value": "下载包的完整性校验未通过，已放弃安装，请重试。",
+   "kind": "single",
+   "count": 1,
+   "first": 41992
+  },
+  {
+   "value": "★ 觉得好用？在 GitHub 点个 Star",
+   "kind": "single",
+   "count": 1,
+   "first": 72631
+  },
+  {
+   "value": "例如：local、prod、analytics",
+   "kind": "single",
+   "count": 1,
+   "first": 84388
+  },
+  {
+   "value": "verify-full（校验 CA 与主机名）",
+   "kind": "single",
+   "count": 1,
+   "first": 86671
+  },
+  {
+   "value": "仅限只读查询（禁用此连接的 sql_exec）",
+   "kind": "single",
+   "count": 1,
+   "first": 87243
+  },
+  {
+   "value": "配置已被其他窗口修改，请刷新最新配置后再保存。",
+   "kind": "single",
+   "count": 1,
+   "first": 90346
+  },
+  {
+   "value": "请填写连接 URI，或提供数据库名与主机信息。",
+   "kind": "single",
+   "count": 1,
+   "first": 90831
+  },
+  {
+   "value": "有未保存的修改。请先保存或放弃修改，再更新。",
+   "kind": "single",
+   "count": 1,
+   "first": 37938
+  },
+  {
+   "value": "未找到目标版本或已被源撤回，请重新检查更新。",
+   "kind": "single",
+   "count": 1,
+   "first": 41757
+  },
+  {
+   "value": "最大行数必须是 1–10000 之间的整数。",
+   "kind": "single",
+   "count": 1,
+   "first": 91042
+  },
+  {
+   "value": "有页面操作或对话框尚未结束，请完成后再试。",
+   "kind": "single",
+   "count": 1,
+   "first": 38038
+  },
+  {
+   "value": "DSH 正在执行任务或安装，请等操作结束。",
+   "kind": "single",
+   "count": 1,
+   "first": 38370
+  },
+  {
+   "value": "目标版本与当前运行的 DSH 版本不兼容。",
+   "kind": "single",
+   "count": 1,
+   "first": 41170
+  },
+  {
+   "value": "以后有兼容新版本时，需要空闲自动热更新吗？",
+   "kind": "single",
+   "count": 1,
+   "first": 67579
+  },
+  {
+   "value": "已推迟此插件的工作台更新提示 24 小时。",
+   "kind": "single",
+   "count": 1,
+   "first": 75470
+  },
+  {
+   "value": "敏感列脱敏 (redactColumns)",
+   "kind": "single",
+   "count": 1,
+   "first": 88832
+  },
+  {
+   "value": "只有 profile 拥有者能管理更新。",
+   "kind": "single",
+   "count": 1,
+   "first": 39912
+  },
+  {
+   "value": "此内置或受保护插件不支持在此处移除替换。",
+   "kind": "single",
+   "count": 1,
+   "first": 41417
+  },
+  {
+   "value": "连接 npm 源时网络中断，请稍后重试。",
+   "kind": "single",
+   "count": 1,
+   "first": 41527
+  },
+  {
+   "value": "端口必须是 1–65535 之间的整数。",
+   "kind": "single",
+   "count": 1,
+   "first": 90945
+  },
+  {
+   "value": "另一个窗口修改了偏好，已刷新，请重试。",
+   "kind": "single",
+   "count": 1,
+   "first": 39179
+  },
+  {
+   "value": "需要换成与该版本匹配的 Node.js",
+   "kind": "single",
+   "count": 1,
+   "first": 43531
+  },
+  {
+   "value": "空闲时自动热更新 Suite 兼容版本",
+   "kind": "single",
+   "count": 1,
+   "first": 71005
+  },
+  {
+   "value": "verify-ca（校验 CA 证书）",
+   "kind": "single",
+   "count": 1,
+   "first": 86595
+  },
+  {
+   "value": "CA 证书路径或 PEM 原文（可选）",
+   "kind": "single",
+   "count": 1,
+   "first": 87022
+  },
+  {
+   "value": "范围 1–10000（默认 1000）",
+   "kind": "single",
+   "count": 1,
+   "first": 88450
+  },
+  {
+   "value": "DSH 会话已失效，请刷新页面后重试。",
+   "kind": "single",
+   "count": 1,
+   "first": 90161
+  },
+  {
+   "value": "包管理器请求超时，请检查网络后重试。",
+   "kind": "single",
+   "count": 1,
+   "first": 41638
+  },
+  {
+   "value": "没有匹配当前兼容性要求的已发布版本。",
+   "kind": "single",
+   "count": 1,
+   "first": 41881
+  },
+  {
+   "value": "需要换成与该版本匹配的 DSH 本体",
+   "kind": "single",
+   "count": 1,
+   "first": 43448
+  },
+  {
+   "value": "这个版本不是可加载的 DSH 插件包",
+   "kind": "single",
+   "count": 1,
+   "first": 43703
+  },
+  {
+   "value": "允许 Suite 空闲时自动热更新？",
+   "kind": "single",
+   "count": 1,
+   "first": 59539
+  },
+  {
+   "value": "无法确认任务是否空闲，已暂停安装。",
+   "kind": "single",
+   "count": 1,
+   "first": 38489
+  },
+  {
+   "value": "版本已变化或暂不兼容，请重新检查。",
+   "kind": "single",
+   "count": 1,
+   "first": 39523
+  },
+  {
+   "value": "发布元数据的兼容范围与当前环境不符",
+   "kind": "single",
+   "count": 1,
+   "first": 43807
+  },
+  {
+   "value": "本地 / 外部来源，保留原安装方式",
+   "kind": "single",
+   "count": 1,
+   "first": 75778
+  },
+  {
+   "value": "当前由环境变量提供（填写将覆盖）",
+   "kind": "single",
+   "count": 1,
+   "first": 85877
+  },
+  {
+   "value": "恢复未成功，请检查官方插件管理",
+   "kind": "single",
+   "count": 1,
+   "first": 44641
+  },
+  {
+   "value": "结果未确认，请检查官方插件管理",
+   "kind": "single",
+   "count": 1,
+   "first": 44723
+  },
+  {
+   "value": "允许这个插件空闲时自动热更新？",
+   "kind": "single",
+   "count": 1,
+   "first": 59608
+  },
+  {
+   "value": "自动检查 Suite 整包更新",
+   "kind": "single",
+   "count": 1,
+   "first": 70471
+  },
+  {
+   "value": "加载异常，请先检查原生插件管理",
+   "kind": "single",
+   "count": 1,
+   "first": 75876
+  },
+  {
+   "value": "数据库名 (Database)",
+   "kind": "single",
+   "count": 1,
+   "first": 85532
+  },
+  {
+   "value": "disable（禁用 TLS）",
+   "kind": "single",
+   "count": 1,
+   "first": 86348
+  },
+  {
+   "value": "安全护栏设置已保存并即时生效。",
+   "kind": "single",
+   "count": 1,
+   "first": 89957
+  },
+  {
+   "value": "当前配置为只读，无法保存修改。",
+   "kind": "single",
+   "count": 1,
+   "first": 90256
+  },
+  {
+   "value": "检查结果已过期，请重新检查。",
+   "kind": "single",
+   "count": 1,
+   "first": 38933
+  },
+  {
+   "value": "磁盘空间不足，请清理后重试。",
+   "kind": "single",
+   "count": 1,
+   "first": 42116
+  },
+  {
+   "value": "未找到此版本的独立更新记录。",
+   "kind": "single",
+   "count": 1,
+   "first": 58366
+  },
+  {
+   "value": "当前任务或对话框结束后可更新",
+   "kind": "single",
+   "count": 1,
+   "first": 63821
+  },
+  {
+   "value": "可选（推荐通过环境变量提供）",
+   "kind": "single",
+   "count": 1,
+   "first": 85967
+  },
+  {
+   "value": "启用内置 12 条敏感列规则",
+   "kind": "single",
+   "count": 1,
+   "first": 88946
+  },
+  {
+   "value": "作者已把这个版本标记为弃用",
+   "kind": "single",
+   "count": 1,
+   "first": 43615
+  },
+  {
+   "value": "确认更新 Suite 整包",
+   "kind": "single",
+   "count": 1,
+   "first": 59692
+  },
+  {
+   "value": "密码 (Password)",
+   "kind": "single",
+   "count": 1,
+   "first": 85743
+  },
+  {
+   "value": "require（强制加密）",
+   "kind": "single",
+   "count": 1,
+   "first": 86531
+  },
+  {
+   "value": "启用 TLS (true)",
+   "kind": "single",
+   "count": 1,
+   "first": 86749
+  },
+  {
+   "value": "未找到该连接，请刷新列表。",
+   "kind": "single",
+   "count": 1,
+   "first": 90476
+  },
+  {
+   "value": "更新未成功，已恢复原版本",
+   "kind": "single",
+   "count": 1,
+   "first": 44560
+  },
+  {
+   "value": "更新 Suite 至 v",
+   "kind": "single",
+   "count": 1,
+   "first": 63318
+  },
+  {
+   "value": "新版本暂不兼容当前环境：",
+   "kind": "single",
+   "count": 1,
+   "first": 69639
+  },
+  {
+   "value": "空闲时自动热更新兼容版本",
+   "kind": "single",
+   "count": 1,
+   "first": 71084
+  },
+  {
+   "value": "升级为包含兼容功能小版本",
+   "kind": "single",
+   "count": 1,
+   "first": 71845
+  },
+  {
+   "value": "已忽略提醒，仍可手动更新",
+   "kind": "single",
+   "count": 1,
+   "first": 76058
+  },
+  {
+   "value": "随 Suite 整包管理",
+   "kind": "single",
+   "count": 1,
+   "first": 76441
+  },
+  {
+   "value": "TLS / SSL 模式",
+   "kind": "single",
+   "count": 1,
+   "first": 86246
+  },
+  {
+   "value": "allow（允许非加密）",
+   "kind": "single",
+   "count": 1,
+   "first": 86405
+  },
+  {
+   "value": "prefer（优先加密）",
+   "kind": "single",
+   "count": 1,
+   "first": 86466
+  },
+  {
+   "value": "已安装，等待你手动重启",
+   "kind": "single",
+   "count": 1,
+   "first": 44496
+  },
+  {
+   "value": "空闲自动热更新：兼容版",
+   "kind": "single",
+   "count": 1,
+   "first": 70153
+  },
+  {
+   "value": "空闲自动热更新：仅补丁",
+   "kind": "single",
+   "count": 1,
+   "first": 70204
+  },
+  {
+   "value": "自动检查这个插件的更新",
+   "kind": "single",
+   "count": 1,
+   "first": 70531
+  },
+  {
+   "value": "提交建议 / 问题反馈",
+   "kind": "single",
+   "count": 1,
+   "first": 72793
+  },
+  {
+   "value": "SQLite 文件路径",
+   "kind": "single",
+   "count": 1,
+   "first": 85209
+  },
+  {
+   "value": "主机地址 (Host)",
+   "kind": "single",
+   "count": 1,
+   "first": 85355
+  },
+  {
+   "value": "，无需把密码写入配置。",
+   "kind": "single",
+   "count": 1,
+   "first": 86176
+  },
+  {
+   "value": "自定义列名或 /正则/",
+   "kind": "single",
+   "count": 1,
+   "first": 89033
+  },
+  {
+   "value": "连接已保存并即时生效。",
+   "kind": "single",
+   "count": 1,
+   "first": 89813
+  },
+  {
+   "value": "操作失败，请稍后重试。",
+   "kind": "single",
+   "count": 1,
+   "first": 90562
+  },
+  {
+   "value": " · 自动更新与反馈",
+   "kind": "single",
+   "count": 1,
+   "first": 51941
+  },
+  {
+   "value": "断开的窗口都已关闭？",
+   "kind": "single",
+   "count": 1,
+   "first": 58649
+  },
+  {
+   "value": "已关闭，重新确认状态",
+   "kind": "single",
+   "count": 1,
+   "first": 59360
+  },
+  {
+   "value": "请先保存修改后再更新",
+   "kind": "single",
+   "count": 1,
+   "first": 63724
+  },
+  {
+   "value": "重新确认已关闭的窗口",
+   "kind": "single",
+   "count": 1,
+   "first": 69518
+  },
+  {
+   "value": "正在读取数据库配置…",
+   "kind": "single",
+   "count": 1,
+   "first": 82493
+  },
+  {
+   "value": "连接 URI（可选）",
+   "kind": "single",
+   "count": 1,
+   "first": 84504
+  },
+  {
+   "value": "用户名 (User)",
+   "kind": "single",
+   "count": 1,
+   "first": 85630
+  },
+  {
+   "value": "写操作超时 (ms)",
+   "kind": "single",
+   "count": 1,
+   "first": 88680
+  },
+  {
+   "value": "脱敏规则（每行一条）",
+   "kind": "single",
+   "count": 1,
+   "first": 89213
+  },
+  {
+   "value": "正在读取更新状态…",
+   "kind": "single",
+   "count": 1,
+   "first": 55442
+  },
+  {
+   "value": "允许空闲自动热更新",
+   "kind": "single",
+   "count": 1,
+   "first": 61085
+  },
+  {
+   "value": "Suite 新版本",
+   "kind": "single",
+   "count": 1,
+   "first": 64794
+  },
+  {
+   "value": "开启空闲自动热更新",
+   "kind": "single",
+   "count": 2,
+   "first": 66740
+  },
+  {
+   "value": "空闲自动热更新：关",
+   "kind": "single",
+   "count": 1,
+   "first": 70253
+  },
+  {
+   "value": "这个插件的更新偏好",
+   "kind": "single",
+   "count": 1,
+   "first": 70361
+  },
+  {
+   "value": "检查失败，可以重试",
+   "kind": "single",
+   "count": 1,
+   "first": 75960
+  },
+  {
+   "value": "当前已是最新稳定版",
+   "kind": "single",
+   "count": 1,
+   "first": 76186
+  },
+  {
+   "value": "尚未配置外部数据库",
+   "kind": "single",
+   "count": 1,
+   "first": 83235
+  },
+  {
+   "value": "端口 (Port)",
+   "kind": "single",
+   "count": 1,
+   "first": 85488
+  },
+  {
+   "value": "查询超时 (ms)",
+   "kind": "single",
+   "count": 1,
+   "first": 88529
+  },
+  {
+   "value": "宿主正在检查版本",
+   "kind": "single",
+   "count": 1,
+   "first": 44010
+  },
+  {
+   "value": " · 版本与更新",
+   "kind": "single",
+   "count": 1,
+   "first": 51990
+  },
+  {
+   "value": "查看仓库更新记录",
+   "kind": "single",
+   "count": 1,
+   "first": 58532
+  },
+  {
+   "value": "等待窗口状态确认",
+   "kind": "single",
+   "count": 1,
+   "first": 63947
+  },
+  {
+   "value": "推迟提醒 24h",
+   "kind": "single",
+   "count": 1,
+   "first": 74154
+  },
+  {
+   "value": "留空保留已存密码",
+   "kind": "single",
+   "count": 1,
+   "first": 85800
+  },
+  {
+   "value": "也可设置环境变量",
+   "kind": "single",
+   "count": 1,
+   "first": 86107
+  },
+  {
+   "value": "请填写连接名称。",
+   "kind": "single",
+   "count": 1,
+   "first": 90639
+  },
+  {
+   "value": "确认更新此插件",
+   "kind": "single",
+   "count": 1,
+   "first": 59744
+  },
+  {
+   "value": "确认已关闭窗口",
+   "kind": "single",
+   "count": 1,
+   "first": 65385
+  },
+  {
+   "value": " · 自动更新",
+   "kind": "single",
+   "count": 2,
+   "first": 67433
+  },
+  {
+   "value": "自动更新与提醒",
+   "kind": "single",
+   "count": 1,
+   "first": 69935
+  },
+  {
+   "value": "开源仓库与反馈",
+   "kind": "single",
+   "count": 1,
+   "first": 72404
+  },
+  {
+   "value": "有兼容的新版本",
+   "kind": "single",
+   "count": 1,
+   "first": 76123
+  },
+  {
+   "value": "忽略此版本提醒",
+   "kind": "single",
+   "count": 1,
+   "first": 77739
+  },
+  {
+   "value": "添加数据库连接",
+   "kind": "single",
+   "count": 1,
+   "first": 84224
+  },
+  {
+   "value": "默认 / 关闭",
+   "kind": "single",
+   "count": 1,
+   "first": 86300
+  },
+  {
+   "value": "内置匹配列名：",
+   "kind": "single",
+   "count": 1,
+   "first": 89125
+  },
+  {
+   "value": "正在卸载旧版",
+   "kind": "single",
+   "count": 1,
+   "first": 44068
+  },
+  {
+   "value": "正在加载新版",
+   "kind": "single",
+   "count": 1,
+   "first": 44133
+  },
+  {
+   "value": "正在恢复旧版",
+   "kind": "single",
+   "count": 1,
+   "first": 44192
+  },
+  {
+   "value": "正在核对版本",
+   "kind": "single",
+   "count": 1,
+   "first": 44322
+  },
+  {
+   "value": "正在请求取消",
+   "kind": "single",
+   "count": 1,
+   "first": 44405
+  },
+  {
+   "value": "更新记录内容",
+   "kind": "single",
+   "count": 1,
+   "first": 58241
+  },
+  {
+   "value": "检查整包更新",
+   "kind": "single",
+   "count": 1,
+   "first": 62696
+  },
+  {
+   "value": "自动检查：开",
+   "kind": "single",
+   "count": 1,
+   "first": 70034
+  },
+  {
+   "value": "自动检查：关",
+   "kind": "single",
+   "count": 1,
+   "first": 70062
+  },
+  {
+   "value": "忽略此版提醒",
+   "kind": "single",
+   "count": 1,
+   "first": 74432
+  },
+  {
+   "value": "环境变量密码",
+   "kind": "single",
+   "count": 1,
+   "first": 83656
+  },
+  {
+   "value": "确定删除连接",
+   "kind": "single",
+   "count": 1,
+   "first": 83982
+  },
+  {
+   "value": "清除已存密码",
+   "kind": "single",
+   "count": 1,
+   "first": 86047
+  },
+  {
+   "value": "测试草稿连接",
+   "kind": "single",
+   "count": 1,
+   "first": 87354
+  },
+  {
+   "value": "全局只读模式",
+   "kind": "single",
+   "count": 1,
+   "first": 87767
+  },
+  {
+   "value": "写操作审批门",
+   "kind": "single",
+   "count": 1,
+   "first": 87977
+  },
+  {
+   "value": "单次最大行数",
+   "kind": "single",
+   "count": 1,
+   "first": 88395
+  },
+  {
+   "value": "有未保存更改",
+   "kind": "single",
+   "count": 1,
+   "first": 89643
+  },
+  {
+   "value": "保存安全设置",
+   "kind": "single",
+   "count": 1,
+   "first": 89732
+  },
+  {
+   "value": "连接已删除。",
+   "kind": "single",
+   "count": 1,
+   "first": 89893
+  },
+  {
+   "value": "更新未成功",
+   "kind": "single",
+   "count": 1,
+   "first": 44841
+  },
+  {
+   "value": "正在读取…",
+   "kind": "single",
+   "count": 1,
+   "first": 58139
+  },
+  {
+   "value": "更新为 v",
+   "kind": "single",
+   "count": 1,
+   "first": 62207
+  },
+  {
+   "value": "安装此版本",
+   "kind": "single",
+   "count": 1,
+   "first": 62456
+  },
+  {
+   "value": "正在检查…",
+   "kind": "single",
+   "count": 2,
+   "first": 62660
+  },
+  {
+   "value": "更新至 v",
+   "kind": "single",
+   "count": 1,
+   "first": 63359
+  },
+  {
+   "value": "明天再提醒",
+   "kind": "single",
+   "count": 2,
+   "first": 66166
+  },
+  {
+   "value": "上次检查：",
+   "kind": "single",
+   "count": 1,
+   "first": 76680
+  },
+  {
+   "value": "数据库连接",
+   "kind": "single",
+   "count": 1,
+   "first": 83081
+  },
+  {
+   "value": "1 个连接",
+   "kind": "single",
+   "count": 1,
+   "first": 83190
+  },
+  {
+   "value": "密码已保存",
+   "kind": "single",
+   "count": 1,
+   "first": 83608
+  },
+  {
+   "value": "临时内存库",
+   "kind": "single",
+   "count": 1,
+   "first": 83703
+  },
+  {
+   "value": "数据库引擎",
+   "kind": "single",
+   "count": 1,
+   "first": 84467
+  },
+  {
+   "value": "正在保存…",
+   "kind": "single",
+   "count": 1,
+   "first": 87445
+  },
+  {
+   "value": "正在安装",
+   "kind": "single",
+   "count": 1,
+   "first": 44368
+  },
+  {
+   "value": "更新记录",
+   "kind": "single",
+   "count": 4,
+   "first": 57952
+  },
+  {
+   "value": "保持关闭",
+   "kind": "single",
+   "count": 1,
+   "first": 60860
+  },
+  {
+   "value": "检查更新",
+   "kind": "single",
+   "count": 1,
+   "first": 62733
+  },
+  {
+   "value": "重新检查",
+   "kind": "single",
+   "count": 1,
+   "first": 62958
+  },
+  {
+   "value": "有新版本",
+   "kind": "single",
+   "count": 1,
+   "first": 64827
+  },
+  {
+   "value": "取消更新",
+   "kind": "single",
+   "count": 2,
+   "first": 65593
+  },
+  {
+   "value": "忽略此版",
+   "kind": "single",
+   "count": 1,
+   "first": 66461
+  },
+  {
+   "value": "更新进度",
+   "kind": "single",
+   "count": 1,
+   "first": 68078
+  },
+  {
+   "value": "关闭提示",
+   "kind": "single",
+   "count": 1,
+   "first": 69097
+  },
+  {
+   "value": "更新选项",
+   "kind": "single",
+   "count": 1,
+   "first": 69977
+  },
+  {
+   "value": "组件仓库",
+   "kind": "single",
+   "count": 1,
+   "first": 72980
+  },
+  {
+   "value": "尚未检查",
+   "kind": "single",
+   "count": 1,
+   "first": 76228
+  },
+  {
+   "value": "刷新中…",
+   "kind": "single",
+   "count": 1,
+   "first": 82404
+  },
+  {
+   "value": "添加连接",
+   "kind": "single",
+   "count": 1,
+   "first": 82450
+  },
+  {
+   "value": "重新加载",
+   "kind": "single",
+   "count": 1,
+   "first": 82552
+  },
+  {
+   "value": "测试连接",
+   "kind": "single",
+   "count": 1,
+   "first": 83751
+  },
+  {
+   "value": "测试中…",
+   "kind": "single",
+   "count": 1,
+   "first": 83787
+  },
+  {
+   "value": "确认删除",
+   "kind": "single",
+   "count": 1,
+   "first": 83899
+  },
+  {
+   "value": "连接成功",
+   "kind": "single",
+   "count": 1,
+   "first": 84029
+  },
+  {
+   "value": "连接失败",
+   "kind": "single",
+   "count": 1,
+   "first": 84070
+  },
+  {
+   "value": "1 张表",
+   "kind": "single",
+   "count": 1,
+   "first": 84157
+  },
+  {
+   "value": "编辑连接",
+   "kind": "single",
+   "count": 1,
+   "first": 84285
+  },
+  {
+   "value": "连接名称",
+   "kind": "single",
+   "count": 1,
+   "first": 84331
+  },
+  {
+   "value": "保存连接",
+   "kind": "single",
+   "count": 1,
+   "first": 87399
+  },
+  {
+   "value": "安全护栏",
+   "kind": "single",
+   "count": 1,
+   "first": 87513
+  },
+  {
+   "value": "已更新",
+   "kind": "single",
+   "count": 1,
+   "first": 44455
+  },
+  {
+   "value": "已取消",
+   "kind": "single",
+   "count": 1,
+   "first": 44810
+  },
+  {
+   "value": "数据库",
+   "kind": "single",
+   "count": 4,
+   "first": 81836
+  },
+  {
+   "value": "个连接",
+   "kind": "single",
+   "count": 1,
+   "first": 83140
+  },
+  {
+   "value": "关闭",
+   "kind": "single",
+   "count": 6,
+   "first": 58718
+  },
+  {
+   "value": "取消",
+   "kind": "single",
+   "count": 3,
+   "first": 59161
+  },
+  {
+   "value": "刷新",
+   "kind": "single",
+   "count": 1,
+   "first": 82367
+  },
+  {
+   "value": "只读",
+   "kind": "single",
+   "count": 1,
+   "first": 83534
+  },
+  {
+   "value": "编辑",
+   "kind": "single",
+   "count": 1,
+   "first": 83824
+  },
+  {
+   "value": "删除",
+   "kind": "single",
+   "count": 1,
+   "first": 83857
+  },
+  {
+   "value": "张表",
+   "kind": "single",
+   "count": 1,
+   "first": 84119
+  },
+  {
+   "value": "还原",
+   "kind": "single",
+   "count": 1,
+   "first": 89690
+  },
+  {
+   "value": "：",
+   "kind": "single",
+   "count": 1,
+   "first": 128310
+  }
+ ]
+}

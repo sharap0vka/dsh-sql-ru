@@ -1,0 +1,48 @@
+{
+ "file": "sqlite-adapter.js",
+ "unique": 7,
+ "items": [
+  {
+   "value": "SQLite :memory: 连接已因中断或进程退出而失效，内存数据和未提交事务已丢失；请重新建立连接。 / In-memory SQLite connection was invalidated; recreate it explicitly.",
+   "kind": "single",
+   "count": 1,
+   "first": 904
+  },
+  {
+   "value": " SQLite 执行结果可能已提交；连接已重置，未提交事务将回滚，请核对后再重试。 / The write may already have committed; verify its outcome before retrying.",
+   "kind": "single",
+   "count": 1,
+   "first": 1700
+  },
+  {
+   "value": "SQLite 连接中断，会话与未提交事务已重置；排队操作未执行，请核对数据库后重新发起。 / SQLite session was reset; queued operations were not executed.",
+   "kind": "single",
+   "count": 1,
+   "first": 3944
+  },
+  {
+   "value": "SQLite 连接已关闭 / SQLite connection is closed",
+   "kind": "single",
+   "count": 2,
+   "first": 6886
+  },
+  {
+   "value": "当前配置 readOnly=true，禁止写入数据库。",
+   "kind": "single",
+   "count": 1,
+   "first": 8736
+  },
+  {
+   "value": "），连接已重置，未提交事务已回滚。",
+   "kind": "single",
+   "count": 1,
+   "first": 4486
+  },
+  {
+   "value": "SQLite 执行进程已退出（",
+   "kind": "single",
+   "count": 1,
+   "first": 4441
+  }
+ ]
+}

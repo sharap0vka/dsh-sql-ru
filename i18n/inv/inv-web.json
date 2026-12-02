@@ -1,0 +1,180 @@
+{
+ "file": "web.js",
+ "unique": 29,
+ "items": [
+  {
+   "value": "请求必须使用 application/json。",
+   "kind": "single",
+   "count": 1,
+   "first": 8821
+  },
+  {
+   "value": "连接端口号必须是 1–65535 的整数。",
+   "kind": "single",
+   "count": 4,
+   "first": 14219
+  },
+  {
+   "value": "连接字段 readOnly 必须是布尔值。",
+   "kind": "single",
+   "count": 1,
+   "first": 16275
+  },
+  {
+   "value": "writeApproval 必须是布尔值。",
+   "kind": "single",
+   "count": 1,
+   "first": 38265
+  },
+  {
+   "value": "连接字段 ${key} 必须是字符串。",
+   "kind": "template",
+   "count": 1,
+   "first": 15079
+  },
+  {
+   "value": "配置已被其他操作修改，请刷新后再保存。",
+   "kind": "single",
+   "count": 1,
+   "first": 27534
+  },
+  {
+   "value": "缺少连接配置（connection）。",
+   "kind": "single",
+   "count": 1,
+   "first": 28948
+  },
+  {
+   "value": "请求内容超过 256 KiB 上限。",
+   "kind": "single",
+   "count": 2,
+   "first": 12079
+  },
+  {
+   "value": "连接名称（name）必须是字符串。",
+   "kind": "single",
+   "count": 1,
+   "first": 15417
+  },
+  {
+   "value": "请从当前 DSH 设置页面操作。",
+   "kind": "single",
+   "count": 7,
+   "first": 7241
+  },
+  {
+   "value": "请求内容必须是 JSON 对象。",
+   "kind": "single",
+   "count": 1,
+   "first": 11384
+  },
+  {
+   "value": "请提供要测试的连接名或连接草稿。",
+   "kind": "single",
+   "count": 1,
+   "first": 34970
+  },
+  {
+   "value": "readOnly 必须是布尔值。",
+   "kind": "single",
+   "count": 1,
+   "first": 38076
+  },
+  {
+   "value": "仅支持 GET 和 POST。",
+   "kind": "single",
+   "count": 1,
+   "first": 8143
+  },
+  {
+   "value": "请求内容不是有效的 JSON。",
+   "kind": "single",
+   "count": 2,
+   "first": 11269
+  },
+  {
+   "value": "当前配置为只读，无法保存设置。",
+   "kind": "single",
+   "count": 1,
+   "first": 25637
+  },
+  {
+   "value": "当前配置为只读，无法保存修改。",
+   "kind": "single",
+   "count": 1,
+   "first": 28272
+  },
+  {
+   "value": "配置已经变化，请刷新后再保存。",
+   "kind": "single",
+   "count": 1,
+   "first": 28570
+  },
+  {
+   "value": "请先通过 DSH 宿主认证。",
+   "kind": "single",
+   "count": 1,
+   "first": 47979
+  },
+  {
+   "value": "设置面板仅允许本机访问。",
+   "kind": "single",
+   "count": 3,
+   "first": 10016
+  },
+  {
+   "value": "当前宿主不支持保存设置。",
+   "kind": "single",
+   "count": 1,
+   "first": 27220
+  },
+  {
+   "value": "请指定要删除的连接名。",
+   "kind": "single",
+   "count": 1,
+   "first": 31820
+  },
+  {
+   "value": "检测到重复的请求头：",
+   "kind": "single",
+   "count": 1,
+   "first": 9792
+  },
+  {
+   "value": "无效的请求地址。",
+   "kind": "single",
+   "count": 1,
+   "first": 10352
+  },
+  {
+   "value": "未找到该连接：",
+   "kind": "single",
+   "count": 1,
+   "first": 29578
+  },
+  {
+   "value": "未找到该连接",
+   "kind": "single",
+   "count": 2,
+   "first": 32154
+  },
+  {
+   "value": "未知的操作。",
+   "kind": "single",
+   "count": 1,
+   "first": 41271
+  },
+  {
+   "value": "请求已取消",
+   "kind": "single",
+   "count": 2,
+   "first": 13414
+  },
+  {
+   "value": "连接失败",
+   "kind": "single",
+   "count": 2,
+   "first": 6927
+  }
+ ]
+}

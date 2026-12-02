@@ -1,0 +1,234 @@
+{
+ "file": "host-config.js",
+ "unique": 38,
+ "items": [
+  {
+   "value": "TLS/SSL 连接配置（云数据库常用：disable / allow / prefer / require / verify-ca / verify-full、布尔值或 { rejectUnauthorized, ca } 对象）",
+   "kind": "single",
+   "count": 1,
+   "first": 20039
+  },
+  {
+   "value": "可选连接 URI（postgres:// / postgresql:// / mysql:// / sqlite: / file:；显式字段优先；建议密码改用下方脱敏密码字段或环境变量）",
+   "kind": "single",
+   "count": 1,
+   "first": 19029
+  },
+  {
+   "value": "TLS/SSL 模式（云数据库常用：disable / allow / prefer / require / verify-ca / verify-full）",
+   "kind": "single",
+   "count": 1,
+   "first": 21881
+  },
+  {
+   "value": "可选连接 URI（postgres:// / mysql:// / sqlite: / file:；建议密码通过下方脱敏字段或环境变量配置）",
+   "kind": "single",
+   "count": 1,
+   "first": 21392
+  },
+  {
+   "value": "敏感列自动脱敏（false 关闭；true 启用内置 password/secret/token 等脱敏；或填列名子串与 /正则/ 数组）",
+   "kind": "single",
+   "count": 1,
+   "first": 21035
+  },
+  {
+   "value": "敏感列自动脱敏（true 启用内置密码/密钥/Token 脱敏；也可传入列名子串或 /正则/ 模式数组，默认关闭）",
+   "kind": "single",
+   "count": 1,
+   "first": 22254
+  },
+  {
+   "value": "SQLite 文件路径（仅 sqlite 使用，如 E:\\data\\app.db 或 :memory:）",
+   "kind": "single",
+   "count": 1,
+   "first": 21484
+  },
+  {
+   "value": "数据库密码（自动脱敏；留空时自动读取环境变量 DSH_SQL_PASSWORD_<连接名大写>）",
+   "kind": "single",
+   "count": 1,
+   "first": 19466
+  },
+  {
+   "value": "登录密码（脱敏存储；留空则读取环境变量 DSH_SQL_PASSWORD_<连接名大写>）",
+   "kind": "single",
+   "count": 1,
+   "first": 21696
+  },
+  {
+   "value": "数据库连接列表（保存即生效；未配置时默认提供临时 :memory: SQLite 连接）",
+   "kind": "single",
+   "count": 1,
+   "first": 20272
+  },
+  {
+   "value": "MySQL / PostgreSQL 目标库名（必填，或在 url 中提供）",
+   "kind": "single",
+   "count": 1,
+   "first": 19556
+  },
+  {
+   "value": "单连接只读锁（开启后仅该连接禁止 sql_exec 写操作并以只读方式连接）",
+   "kind": "single",
+   "count": 1,
+   "first": 19646
+  },
+  {
+   "value": "数据库连接列表（未添加时使用内置 :memory: SQLite 临时连接）",
+   "kind": "single",
+   "count": 1,
+   "first": 21235
+  },
+  {
+   "value": "目标数据库名（mysql / postgres 必填，或在 url 中指定）",
+   "kind": "single",
+   "count": 1,
+   "first": 21767
+  },
+  {
+   "value": "MySQL / PostgreSQL 主机地址（默认 localhost）",
+   "kind": "single",
+   "count": 1,
+   "first": 19224
+  },
+  {
+   "value": "端口号（PostgreSQL 默认 5432，MySQL 默认 3306）",
+   "kind": "single",
+   "count": 2,
+   "first": 19317
+  },
+  {
+   "value": "写操作审批门（默认开启；每次 sql_exec 前展示语句清单请求确认）",
+   "kind": "single",
+   "count": 1,
+   "first": 20632
+  },
+  {
+   "value": "连接名称（如 local / prod，用于多库切换与环境变量后缀）",
+   "kind": "single",
+   "count": 1,
+   "first": 18813
+  },
+  {
+   "value": "全局只读开关（开启后禁用 sql_exec 并以只读方式连接数据库）",
+   "kind": "single",
+   "count": 1,
+   "first": 20516
+  },
+  {
+   "value": "数据库引擎（sqlite / mysql / postgres）",
+   "kind": "single",
+   "count": 1,
+   "first": 21339
+  },
+  {
+   "value": "数据库引擎：sqlite / mysql / postgres",
+   "kind": "single",
+   "count": 1,
+   "first": 18937
+  },
+  {
+   "value": "数据库连接与查询安全护栏设置（保存立即生效，无需重启 DSH）",
+   "kind": "single",
+   "count": 1,
+   "first": 21151
+  },
+  {
+   "value": "只读查询超时毫秒数（5000–600000，默认 60000）",
+   "kind": "single",
+   "count": 1,
+   "first": 22138
+  },
+  {
+   "value": "写操作超时毫秒数（5000–600000，默认 120000）",
+   "kind": "single",
+   "count": 1,
+   "first": 22196
+  },
+  {
+   "value": "单次只读查询最多返回行数（1–10000，默认 1000）",
+   "kind": "single",
+   "count": 1,
+   "first": 20409
+  },
+  {
+   "value": "单连接只读锁（开启后该连接禁止 sql_exec 写操作）",
+   "kind": "single",
+   "count": 1,
+   "first": 21831
+  },
+  {
+   "value": "单次查询返回行数上限（1–10000，默认 1000）",
+   "kind": "single",
+   "count": 1,
+   "first": 21992
+  },
+  {
+   "value": "SQLite 数据库文件路径（或 :memory:）",
+   "kind": "single",
+   "count": 1,
+   "first": 19160
+  },
+  {
+   "value": "只读模式（开启后彻底禁用 sql_exec 写操作）",
+   "kind": "single",
+   "count": 1,
+   "first": 22041
+  },
+  {
+   "value": "数据库主机名或 IP（默认 localhost）",
+   "kind": "single",
+   "count": 1,
+   "first": 21560
+  },
+  {
+   "value": "单次只读查询超时毫秒数（默认 60000）",
+   "kind": "single",
+   "count": 1,
+   "first": 20773
+  },
+  {
+   "value": "单次写操作超时毫秒数（默认 120000）",
+   "kind": "single",
+   "count": 1,
+   "first": 20899
+  },
+  {
+   "value": "连接名称（如 local / prod）",
+   "kind": "single",
+   "count": 1,
+   "first": 21295
+  },
+  {
+   "value": "自定义 CA 根证书（PEM 文本）",
+   "kind": "single",
+   "count": 1,
+   "first": 19976
+  },
+  {
+   "value": "写操作前请求人工审批（默认开启）",
+   "kind": "single",
+   "count": 1,
+   "first": 22094
+  },
+  {
+   "value": "是否校验证书链与主机名",
+   "kind": "single",
+   "count": 1,
+   "first": 19921
+  },
+  {
+   "value": "数据库登录用户名",
+   "kind": "single",
+   "count": 1,
+   "first": 19392
+  },
+  {
+   "value": "登录用户名",
+   "kind": "single",
+   "count": 1,
+   "first": 21665
+  }
+ ]
+}

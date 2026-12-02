@@ -1,0 +1,186 @@
+{
+ "file": "sql-lexer.js",
+ "unique": 30,
+ "items": [
+  {
+   "value": "sql_query 只接受只读语句（SELECT / PRAGMA / EXPLAIN / SHOW / DESCRIBE / WITH）。写操作请用 sql_exec。",
+   "kind": "single",
+   "count": 1,
+   "first": 12708
+  },
+  {
+   "value": "sql_query 只放行只读 PRAGMA 白名单（table_info / index_list / page_count / user_version 等），",
+   "kind": "single",
+   "count": 1,
+   "first": 11495
+  },
+  {
+   "value": "（PRAGMA name(value) 与 name=value 等价，会改连接或数据库状态）。请用 sql_exec。",
+   "kind": "single",
+   "count": 1,
+   "first": 11283
+  },
+  {
+   "value": "第 ${statementIndex} 条语句包含不可逆的 DROP SCHEMA 操作（将永久删除 Schema）",
+   "kind": "template",
+   "count": 1,
+   "first": 19927
+  },
+  {
+   "value": "第 ${statementIndex} 条语句包含不可逆的 DROP DATABASE 操作（将永久删除数据库）",
+   "kind": "template",
+   "count": 1,
+   "first": 19672
+  },
+  {
+   "value": "第 ${statementIndex} 条语句为无 WHERE 条件的 DELETE（将删除整张表所有行）",
+   "kind": "template",
+   "count": 1,
+   "first": 21291
+  },
+  {
+   "value": "第 ${statementIndex} 条语句为无 WHERE 条件的 UPDATE（将修改整张表所有行）",
+   "kind": "template",
+   "count": 1,
+   "first": 21505
+  },
+  {
+   "value": "sql_query 不接受 FOR UPDATE/FOR SHARE 行锁查询，请用 sql_exec。",
+   "kind": "single",
+   "count": 1,
+   "first": 13597
+  },
+  {
+   "value": "第 ${statementIndex} 条语句包含不可逆的 DROP TABLE 操作（将永久删除对象）",
+   "kind": "template",
+   "count": 1,
+   "first": 20183
+  },
+  {
+   "value": "sql_query 不接受 SELECT INTO（写表或 OUTFILE），请用 sql_exec。",
+   "kind": "single",
+   "count": 1,
+   "first": 13468
+  },
+  {
+   "value": "第 ${statementIndex} 条语句包含不可逆的 TRUNCATE 操作（将清空整张表）",
+   "kind": "template",
+   "count": 1,
+   "first": 20557
+  },
+  {
+   "value": "第 ${statementIndex} 条语句包含不可逆的 DROP 操作（将永久删除对象）",
+   "kind": "template",
+   "count": 1,
+   "first": 20356
+  },
+  {
+   "value": "无法解析这条 PRAGMA，sql_query 只接受只读的 PRAGMA 内省语句。",
+   "kind": "single",
+   "count": 1,
+   "first": 10966
+  },
+  {
+   "value": "，sql_query 只接受只读查询。写操作请用 sql_exec。",
+   "kind": "single",
+   "count": 1,
+   "first": 13807
+  },
+  {
+   "value": "sql_query 不接受带参数的 PRAGMA ",
+   "kind": "single",
+   "count": 1,
+   "first": 11226
+  },
+  {
+   "value": " 不在白名单内。需要修改请用 sql_exec。",
+   "kind": "single",
+   "count": 1,
+   "first": 11609
+  },
+  {
+   "value": "sql_query 一次只允许一条语句。",
+   "kind": "single",
+   "count": 1,
+   "first": 12866
+  },
+  {
+   "value": " 个字符，见本次工具调用参数。",
+   "kind": "single",
+   "count": 1,
+   "first": 24069
+  },
+  {
+   "value": "检测到写操作关键字 ",
+   "kind": "single",
+   "count": 1,
+   "first": 13769
+  },
+  {
+   "value": "完整 SQL 共 ",
+   "kind": "single",
+   "count": 1,
+   "first": 24038
+  },
+  {
+   "value": "⚠️ 高危提示：",
+   "kind": "single",
+   "count": 1,
+   "first": 23183
+  },
+  {
+   "value": "完整 SQL：",
+   "kind": "single",
+   "count": 1,
+   "first": 23976
+  },
+  {
+   "value": "  …另有 ",
+   "kind": "single",
+   "count": 2,
+   "first": 23398
+  },
+  {
+   "value": " 条高危提示",
+   "kind": "single",
+   "count": 1,
+   "first": 23451
+  },
+  {
+   "value": "(空语句)",
+   "kind": "single",
+   "count": 1,
+   "first": 22815
+  },
+  {
+   "value": " 条语句：",
+   "kind": "single",
+   "count": 1,
+   "first": 23519
+  },
+  {
+   "value": "语句类型：",
+   "kind": "single",
+   "count": 1,
+   "first": 23828
+  },
+  {
+   "value": " 条语句",
+   "kind": "single",
+   "count": 1,
+   "first": 23804
+  },
+  {
+   "value": "共 ",
+   "kind": "single",
+   "count": 1,
+   "first": 23493
+  },
+  {
+   "value": "，",
+   "kind": "single",
+   "count": 1,
+   "first": 23913
+  }
+ ]
+}

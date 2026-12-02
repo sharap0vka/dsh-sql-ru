@@ -1,0 +1,42 @@
+{
+ "file": "adapters.js",
+ "unique": 6,
+ "items": [
+  {
+   "value": "带参数（params）的 sql_exec 仅支持单条语句。",
+   "kind": "single",
+   "count": 2,
+   "first": 22182
+  },
+  {
+   "value": "当前配置 readOnly=true，禁止写入数据库。",
+   "kind": "single",
+   "count": 2,
+   "first": 21717
+  },
+  {
+   "value": "，请检查文件路径或直接提供 PEM 证书内容。",
+   "kind": "single",
+   "count": 1,
+   "first": 6389
+  },
+  {
+   "value": "schema 非法（不能包含多段路径）：",
+   "kind": "single",
+   "count": 1,
+   "first": 5212
+  },
+  {
+   "value": "SSL CA 证书文件不存在：",
+   "kind": "single",
+   "count": 1,
+   "first": 6359
+  },
+  {
+   "value": "表名",
+   "kind": "single",
+   "count": 4,
+   "first": 16508
+  }
+ ]
+}

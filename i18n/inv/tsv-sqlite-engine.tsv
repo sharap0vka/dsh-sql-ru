@@ -1,0 +1,7 @@
+1	[1x]	"带参数（params）的 sql_exec 仅支持单条语句。"
+2	[1x]	"当前配置 readOnly=true，禁止写入数据库。"
+3	[1x]	"schema 非法（不能包含多段路径）："
+4	[1x]	"无法打开 SQLite 文件 "
+5	[1x]	"（readOnly="
+6	[1x]	"）："
+7	[2x]	"表名"

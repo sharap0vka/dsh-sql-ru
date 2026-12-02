@@ -1,0 +1,7 @@
+1	[1x]	"SQLite :memory: 连接已因中断或进程退出而失效，内存数据和未提交事务已丢失；请重新建立连接。 / In-memory SQLite connection was invalidated; recreate it explicitly."
+2	[1x]	" SQLite 执行结果可能已提交；连接已重置，未提交事务将回滚，请核对后再重试。 / The write may already have committed; verify its outcome before retrying."
+3	[1x]	"SQLite 连接中断，会话与未提交事务已重置；排队操作未执行，请核对数据库后重新发起。 / SQLite session was reset; queued operations were not executed."
+4	[2x]	"SQLite 连接已关闭 / SQLite connection is closed"
+5	[1x]	"当前配置 readOnly=true，禁止写入数据库。"
+6	[1x]	"），连接已重置，未提交事务已回滚。"
+7	[1x]	"SQLite 执行进程已退出（"

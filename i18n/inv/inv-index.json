@@ -1,0 +1,78 @@
+{
+ "file": "index.js",
+ "unique": 12,
+ "items": [
+  {
+   "value": "目标连接 ${targetConn.name} 为只读配置（readOnly=true），sql_exec 已禁用 / Connection \"${targetConn.name}\" is read-only; sql_exec is disabled.",
+   "kind": "template",
+   "count": 1,
+   "first": 6450
+  },
+  {
+   "value": "当前全局配置为只读模式（readOnly=true），sql_exec 已禁用 / Global read-only configuration; sql_exec is disabled.",
+   "kind": "single",
+   "count": 1,
+   "first": 6206
+  },
+  {
+   "value": "目标连接：${connection.name}（${connection.engine} @ ${targetDesc}）",
+   "kind": "template",
+   "count": 1,
+   "first": 1420
+  },
+  {
+   "value": " 的数据库连接，无需审批。请先调用 sql_list 查看现有连接名。",
+   "kind": "single",
+   "count": 1,
+   "first": 6957
+  },
+  {
+   "value": "目标连接：${requestedName}（未在配置中找到）",
+   "kind": "template",
+   "count": 1,
+   "first": 1101
+  },
+  {
+   "value": "sql_exec 写操作需要确认：",
+   "kind": "single",
+   "count": 1,
+   "first": 7335
+  },
+  {
+   "value": "目标连接：未配置",
+   "kind": "single",
+   "count": 1,
+   "first": 1148
+  },
+  {
+   "value": "未找到名为 ",
+   "kind": "single",
+   "count": 1,
+   "first": 6930
+  },
+  {
+   "value": " …另有 ",
+   "kind": "single",
+   "count": 1,
+   "first": 2787
+  },
+  {
+   "value": "绑定参数（",
+   "kind": "single",
+   "count": 1,
+   "first": 2869
+  },
+  {
+   "value": " 个参数",
+   "kind": "single",
+   "count": 1,
+   "first": 2837
+  },
+  {
+   "value": " 个）：",
+   "kind": "single",
+   "count": 1,
+   "first": 2895
+  }
+ ]
+}

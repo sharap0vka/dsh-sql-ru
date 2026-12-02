@@ -1,0 +1,828 @@
+{
+ "file": "tools.js",
+ "unique": 137,
+ "items": [
+  {
+   "value": "执行只读 SQL 查询（SELECT / PRAGMA / EXPLAIN / SHOW / DESCRIBE / WITH）。词法级校验按引擎处理反斜杠转义，拒绝 data-modifying CTE、SELECT INTO、FOR UPDATE/FOR SHARE、非白名单 PRAGMA 与多语句。支持 limit、参数化查询 params、敏感列脱敏（redactColumns）与 table/markdown/csv/json 格式输出。MySQL / PostgreSQL 每次查询使用独立只读事务并回滚，不受 readOnly 开关影响；PostgreSQL 还以扩展协议拒绝多命令。connection 为连接名（缺省第一个连接）。写操作请用 sql_exec。",
+   "kind": "single",
+   "count": 1,
+   "first": 25817
+  },
+  {
+   "value": "提示：当前尚未配置外部数据库，正在使用内置临时内存库（sqlite @ :memory:）。如需连接自己的 SQLite / MySQL / PostgreSQL，请在 DSH「设置 → 插件 → 数据库（dsh-sql）」添加 connections（保存即生效），或在 cordis.patch.yml 配置（密码可填配置项或用环境变量 DSH_SQL_PASSWORD_<连接名大写>）。",
+   "kind": "single",
+   "count": 1,
+   "first": 25114
+  },
+  {
+   "value": "查看数据库结构：不给 table / tables 时列出表清单（可用 schema / pattern 过滤）；给 table（支持 schema.table）返回该表的列（类型/非空/主键/默认值/枚举值/注释）、索引与外键信息；给 tables（最多 20 张）可一次并发获取多张表结构。",
+   "kind": "single",
+   "count": 1,
+   "first": 36970
+  },
+  {
+   "value": "TLS/SSL 握手或加密校验失败：请在连接配置中检查 ssl 选项（云数据库通常用 ssl: \"require\" 或 \"verify-full\"，自签名证书可配置 { rejectUnauthorized: false } 或提供 ca 证书；仅本地可信网络可设为 \"disable\"）。",
+   "kind": "single",
+   "count": 1,
+   "first": 5591
+  },
+  {
+   "value": " 里没有用户表（当前尚未配置外部数据库，正在使用内置临时内存库 :memory:。请在 DSH「设置 → 插件 → 数据库（dsh-sql）」添加你的 SQLite / MySQL / PostgreSQL 连接，保存即生效；或在 cordis.patch.yml 配置）。",
+   "kind": "single",
+   "count": 1,
+   "first": 43910
+  },
+  {
+   "value": "- 下一步：在 DSH「设置 → 插件 → 数据库（dsh-sql）」或 cordis.patch.yml 逐个修好上面的 ❌ 连接（核对 host/port、数据库服务是否启动、账号密码或 SQLite 文件路径与权限），再运行 sql_health 复查。",
+   "kind": "single",
+   "count": 1,
+   "first": 60395
+  },
+  {
+   "value": "执行写操作或 DDL（INSERT / UPDATE / DELETE / CREATE / ALTER / DROP 等，支持参数化 params 与多语句脚本）。受全局/单连接 readOnly 模式与写审批门双重保护。返回影响行数。",
+   "kind": "single",
+   "count": 1,
+   "first": 34152
+  },
+  {
+   "value": "当前全局配置 readOnly=true，sql_exec 已被禁用。需要写操作请在 DSH「设置 → 插件 → 数据库（dsh-sql）」把 readOnly 改为 false（保存即生效），或修改 cordis.patch.yml。",
+   "kind": "single",
+   "count": 1,
+   "first": 35360
+  },
+  {
+   "value": "认证失败：请在 DSH「设置 → 插件 → 数据库（dsh-sql）」核对 user 与 password（保存即生效），或改用环境变量 DSH_SQL_PASSWORD_<连接名大写> 提供密码，避免明文写进配置。",
+   "kind": "single",
+   "count": 1,
+   "first": 5857
+  },
+  {
+   "value": "- 配置提示：当前尚未添加外部数据库，正在使用内置临时内存库（:memory:）；可在 DSH「设置 → 插件 → 数据库（dsh-sql）」添加连接（保存即生效），或在 cordis.patch.yml 配置。",
+   "kind": "single",
+   "count": 1,
+   "first": 60144
+  },
+  {
+   "value": "数据库概览统计：表数量、每张表的行数与占用体积、库总体积（SQLite 按页计算，MySQL/PostgreSQL 走系统表）。connection 为连接名（缺省第一个连接）。适合在写查询前先了解数据规模。",
+   "kind": "single",
+   "count": 1,
+   "first": 49438
+  },
+  {
+   "value": "- 下一步：写审批门当前无法确认。把会话审批策略切到可询问（ask），或由用户明确在「设置 → 插件 → 数据库」将 writeApproval 设为 false（之后 sql_exec 不再询问，慎用）。",
+   "kind": "single",
+   "count": 1,
+   "first": 60635
+  },
+  {
+   "value": "输出格式：table（默认表格）/ markdown / csv / json。markdown / csv / json 会额外返回 formatted 文本，便于展示、落盘或转存。",
+   "kind": "single",
+   "count": 1,
+   "first": 26675
+  },
+  {
+   "value": "下一步：统计信息读不到时，先用 sql_schema 确认表清单可用、账号有读取系统表/information_schema 的权限，再用 sql_query 手动 COUNT(*)。",
+   "kind": "single",
+   "count": 1,
+   "first": 50960
+  },
+  {
+   "value": " 的数据库连接。可用 sql_list 查看现有连接清单，或在 DSH「设置 → 插件 → 数据库（dsh-sql）」/ cordis.patch.yml 中添加该连接。",
+   "kind": "single",
+   "count": 1,
+   "first": 20048
+  },
+  {
+   "value": " 配置了单连接只读锁（readOnly=true），sql_exec 已被禁用。需要写操作请在连接配置中将其 readOnly 改为 false。",
+   "kind": "single",
+   "count": 1,
+   "first": 35856
+  },
+  {
+   "value": " 的列：该表可能不存在、大小写/Schema 不匹配，或当前账号没有读取权限。\n下一步：先调用 sql_schema（不带 table）查看连接 ",
+   "kind": "single",
+   "count": 1,
+   "first": 38392
+  },
+  {
+   "value": "dsh-sql 自检：并发做连通性测试，并汇总安全配置（只读模式、写审批门、敏感列脱敏、行数上限、超时）。遇到问题时先运行本工具定位。",
+   "kind": "single",
+   "count": 1,
+   "first": 58242
+  },
+  {
+   "value": "参数 params 必须是数组（SQLite/MySQL 按 ? 顺序绑定，PostgreSQL 按 $1/$2 顺序绑定）。",
+   "kind": "single",
+   "count": 1,
+   "first": 2326
+  },
+  {
+   "value": "连接或查询超时：请确认网络可达与服务器负载，必要时调大 queryTimeoutMs / execTimeoutMs 后重试。",
+   "kind": "single",
+   "count": 1,
+   "first": 5402
+  },
+  {
+   "value": "\n注意：0 行受影响，通常是 WHERE 条件没有命中数据，或用的是 DDL/多语句脚本；可用 sql_query 复核。",
+   "kind": "single",
+   "count": 1,
+   "first": 34982
+  },
+  {
+   "value": "列出配置的数据库连接并并发做连通性测试（SELECT 1）。返回连接名、引擎、目标、只读/SSL 状态与健康结果。",
+   "kind": "single",
+   "count": 1,
+   "first": 23572
+  },
+  {
+   "value": "下一步：先在 DSH「设置 → 插件 → 数据库（dsh-sql）」或 cordis.patch.yml 修好 ",
+   "kind": "single",
+   "count": 1,
+   "first": 24860
+  },
+  {
+   "value": "（核对 host/port、服务是否启动、账号密码或 SQLite 文件路径），再运行 sql_list 复查。",
+   "kind": "single",
+   "count": 1,
+   "first": 24937
+  },
+  {
+   "value": "表不存在：先用 sql_schema（不带 table）查看该连接的表清单，注意大小写与实际 schema。",
+   "kind": "single",
+   "count": 1,
+   "first": 6242
+  },
+  {
+   "value": "- 说明：全部连接均配置了只读模式（readOnly=true），sql_exec 已禁用，无需写审批门。",
+   "kind": "single",
+   "count": 1,
+   "first": 60987
+  },
+  {
+   "value": "批量查看多张表结构（可选，最多 20 张；支持 schema.table，优先级低于单个 table）。",
+   "kind": "single",
+   "count": 1,
+   "first": 37325
+  },
+  {
+   "value": "参数化查询绑定值数组（可选；SQLite/MySQL 用 ?，PostgreSQL 用 $1/$2）。",
+   "kind": "single",
+   "count": 1,
+   "first": 26523
+  },
+  {
+   "value": "参数化写入绑定值数组（可选；SQLite/MySQL 用 ?，PostgreSQL 用 $1/$2）。",
+   "kind": "single",
+   "count": 1,
+   "first": 34539
+  },
+  {
+   "value": "服务器拒绝本次连接：请核对 pg_hba.conf 与账号来源限制，确认该主机与该用户被允许登录。",
+   "kind": "single",
+   "count": 1,
+   "first": 6731
+  },
+  {
+   "value": "当前策略 never 无法询问；请切换模式或由用户明确设置 writeApproval=false",
+   "kind": "single",
+   "count": 1,
+   "first": 62032
+  },
+  {
+   "value": "SQLite 文件无法打开或没有权限：请检查文件路径是否存在、所在目录可写、进程账号有读写权限。",
+   "kind": "single",
+   "count": 1,
+   "first": 6417
+  },
+  {
+   "value": "Schema 名称（可选；PostgreSQL 可按指定 schema 过滤表清单或限定表名）。",
+   "kind": "single",
+   "count": 1,
+   "first": 37511
+  },
+  {
+   "value": "目标地址拒绝连接：请确认数据库服务已启动、host 与 port 正确，并检查防火墙是否放行。",
+   "kind": "single",
+   "count": 1,
+   "first": 5089
+  },
+  {
+   "value": "连接被对端关闭：可能是服务器重启或中间代理断开，请重试一次；持续出现时检查连接池与代理设置。",
+   "kind": "single",
+   "count": 1,
+   "first": 6578
+  },
+  {
+   "value": "- 说明：readOnly=true 时 sql_exec 被禁用属于配置预期，不是故障。",
+   "kind": "single",
+   "count": 1,
+   "first": 60837
+  },
+  {
+   "value": "主机名解析失败：请检查连接配置里的 host 拼写，以及本机 DNS/网络是否可用。",
+   "kind": "single",
+   "count": 1,
+   "first": 5213
+  },
+  {
+   "value": "表名过滤模式（可选，不带 table 时生效；支持不区分大小写子串或 * 通配符）。",
+   "kind": "single",
+   "count": 1,
+   "first": 37617
+  },
+  {
+   "value": "本次最多返回行数（可选，需为 >= 1 的整数，不能超过全局 maxRows）。",
+   "kind": "single",
+   "count": 1,
+   "first": 26416
+  },
+  {
+   "value": "数据库不存在：请核对连接配置里的 database，或先在服务器上创建该库。",
+   "kind": "single",
+   "count": 1,
+   "first": 6080
+  },
+  {
+   "value": "未找到该表的列（表可能不存在、大小写/Schema 不匹配，或无读取权限）。",
+   "kind": "single",
+   "count": 1,
+   "first": 41330
+  },
+  {
+   "value": " 行，实际结果更多，可加 WHERE/LIMIT 或用 COUNT(*)）",
+   "kind": "single",
+   "count": 1,
+   "first": 27136
+  },
+  {
+   "value": "，可选 table / markdown / csv / json。",
+   "kind": "single",
+   "count": 2,
+   "first": 3494
+  },
+  {
+   "value": " 里没有用户表（库可能是空的，或该账号只能看到部分 Schema）。",
+   "kind": "single",
+   "count": 1,
+   "first": 44151
+  },
+  {
+   "value": "参数 tables 不能为空数组，请至少提供 1 张表名（最多 ",
+   "kind": "single",
+   "count": 1,
+   "first": 2776
+  },
+  {
+   "value": "表名（可选；支持 schema.table；缺省列出全部表）。",
+   "kind": "single",
+   "count": 1,
+   "first": 37211
+  },
+  {
+   "value": "参数 tables 的每一项都必须是非空表名字符串。",
+   "kind": "single",
+   "count": 1,
+   "first": 3172
+  },
+  {
+   "value": "参数 tables 必须是非空字符串数组（1–",
+   "kind": "single",
+   "count": 1,
+   "first": 2652
+  },
+  {
+   "value": "schema 非法（不能包含多段路径）：",
+   "kind": "single",
+   "count": 1,
+   "first": 13175
+  },
+  {
+   "value": "参数 tables 最多支持批量查看 ",
+   "kind": "single",
+   "count": 1,
+   "first": 2928
+  },
+  {
+   "value": "只读 SQL 语句（必填，单条）。",
+   "kind": "single",
+   "count": 1,
+   "first": 26265
+  },
+  {
+   "value": " 的表清单，再用清单里的原名重试。",
+   "kind": "single",
+   "count": 1,
+   "first": 38488
+  },
+  {
+   "value": "连接名（可选，缺省第一个连接）。",
+   "kind": "single",
+   "count": 4,
+   "first": 26343
+  },
+  {
+   "value": "写操作/DDL SQL（必填）。",
+   "kind": "single",
+   "count": 1,
+   "first": 34379
+  },
+  {
+   "value": "全部连接均为只读配置，不允许写入",
+   "kind": "single",
+   "count": 1,
+   "first": 61764
+  },
+  {
+   "value": " 必须是大于等于 1 的整数。",
+   "kind": "single",
+   "count": 1,
+   "first": 2087
+  },
+  {
+   "value": "…输出已达长度上限，仅展示前 ",
+   "kind": "single",
+   "count": 1,
+   "first": 30020
+  },
+  {
+   "value": "开（sql_exec 已禁用）",
+   "kind": "single",
+   "count": 1,
+   "first": 59493
+  },
+  {
+   "value": "）为必填，请提供非空字符串。",
+   "kind": "single",
+   "count": 1,
+   "first": 1784
+  },
+  {
+   "value": " 中没有匹配的表（过滤条件：",
+   "kind": "single",
+   "count": 1,
+   "first": 43699
+  },
+  {
+   "value": "不支持的 format：",
+   "kind": "single",
+   "count": 2,
+   "first": 3463
+  },
+  {
+   "value": "全局只读配置，不允许写入",
+   "kind": "single",
+   "count": 1,
+   "first": 61697
+  },
+  {
+   "value": "关闭；其它宿主策略仍生效",
+   "kind": "single",
+   "count": 1,
+   "first": 61850
+  },
+  {
+   "value": "…仅展示前 30 张表",
+   "kind": "single",
+   "count": 1,
+   "first": 51146
+  },
+  {
+   "value": "…仅展示前 20 行",
+   "kind": "single",
+   "count": 1,
+   "first": 30174
+  },
+  {
+   "value": "dsh-sql 自检",
+   "kind": "single",
+   "count": 1,
+   "first": 58825
+  },
+  {
+   "value": "无法读取宿主审批策略",
+   "kind": "single",
+   "count": 1,
+   "first": 62118
+  },
+  {
+   "value": " 张表，当前传入 ",
+   "kind": "single",
+   "count": 1,
+   "first": 2978
+  },
+  {
+   "value": " 张，请分批查询。",
+   "kind": "single",
+   "count": 1,
+   "first": 3007
+  },
+  {
+   "value": "\n…（预览已截断）",
+   "kind": "single",
+   "count": 1,
+   "first": 27803
+  },
+  {
+   "value": " 批量表结构（共 ",
+   "kind": "single",
+   "count": 1,
+   "first": 40280
+  },
+  {
+   "value": "（表清单读取失败）",
+   "kind": "single",
+   "count": 1,
+   "first": 50298
+  },
+  {
+   "value": " 个数据库连接：",
+   "kind": "single",
+   "count": 1,
+   "first": 23961
+  },
+  {
+   "value": "（UNIQUE）",
+   "kind": "single",
+   "count": 2,
+   "first": 39409
+  },
+  {
+   "value": "- 敏感列脱敏：",
+   "kind": "single",
+   "count": 1,
+   "first": 59987
+  },
+  {
+   "value": "开启；经宿主询问",
+   "kind": "single",
+   "count": 1,
+   "first": 61938
+  },
+  {
+   "value": "- 只读模式：",
+   "kind": "single",
+   "count": 1,
+   "first": 59456
+  },
+  {
+   "value": "- 写审批门：",
+   "kind": "single",
+   "count": 1,
+   "first": 59547
+  },
+  {
+   "value": "- 行数上限：",
+   "kind": "single",
+   "count": 1,
+   "first": 59664
+  },
+  {
+   "value": "ms；写超时 ",
+   "kind": "single",
+   "count": 1,
+   "first": 59738
+  },
+  {
+   "value": "…(已截断)",
+   "kind": "single",
+   "count": 2,
+   "first": 12058
+  },
+  {
+   "value": "未找到名为 ",
+   "kind": "single",
+   "count": 1,
+   "first": 20028
+  },
+  {
+   "value": "（已达上限 ",
+   "kind": "single",
+   "count": 1,
+   "first": 27111
+  },
+  {
+   "value": "（已脱敏列：",
+   "kind": "single",
+   "count": 1,
+   "first": 27478
+  },
+  {
+   "value": "SQL 语句",
+   "kind": "single",
+   "count": 2,
+   "first": 30438
+  },
+  {
+   "value": "没有取到表 ",
+   "kind": "single",
+   "count": 1,
+   "first": 38366
+  },
+  {
+   "value": "：发现问题。",
+   "kind": "single",
+   "count": 1,
+   "first": 58868
+  },
+  {
+   "value": "；查询超时 ",
+   "kind": "single",
+   "count": 1,
+   "first": 59698
+  },
+  {
+   "value": " 张表）。",
+   "kind": "single",
+   "count": 1,
+   "first": 2706
+  },
+  {
+   "value": "\n下一步：",
+   "kind": "single",
+   "count": 1,
+   "first": 7171
+  },
+  {
+   "value": "查询返回 ",
+   "kind": "single",
+   "count": 2,
+   "first": 27883
+  },
+  {
+   "value": " 行（共 ",
+   "kind": "single",
+   "count": 1,
+   "first": 30048
+  },
+  {
+   "value": "执行完成（",
+   "kind": "single",
+   "count": 1,
+   "first": 35099
+  },
+  {
+   "value": "）：影响 ",
+   "kind": "single",
+   "count": 1,
+   "first": 35126
+  },
+  {
+   "value": "读取失败：",
+   "kind": "single",
+   "count": 1,
+   "first": 41071
+  },
+  {
+   "value": "，库体积 ",
+   "kind": "single",
+   "count": 1,
+   "first": 50054
+  },
+  {
+   "value": " 条规则）",
+   "kind": "single",
+   "count": 1,
+   "first": 60038
+  },
+  {
+   "value": "（参数 ",
+   "kind": "single",
+   "count": 1,
+   "first": 1769
+  },
+  {
+   "value": " 张）。",
+   "kind": "single",
+   "count": 1,
+   "first": 2839
+  },
+  {
+   "value": "下一步：",
+   "kind": "single",
+   "count": 1,
+   "first": 7063
+  },
+  {
+   "value": "默认: ",
+   "kind": "single",
+   "count": 1,
+   "first": 14966
+  },
+  {
+   "value": "（枚举：",
+   "kind": "single",
+   "count": 1,
+   "first": 15217
+  },
+  {
+   "value": "，耗时 ",
+   "kind": "single",
+   "count": 2,
+   "first": 26995
+  },
+  {
+   "value": " 格式）",
+   "kind": "single",
+   "count": 1,
+   "first": 27937
+  },
+  {
+   "value": " 的列：",
+   "kind": "single",
+   "count": 1,
+   "first": 38747
+  },
+  {
+   "value": " 张）：",
+   "kind": "single",
+   "count": 1,
+   "first": 40311
+  },
+  {
+   "value": " 张表：",
+   "kind": "single",
+   "count": 1,
+   "first": 44279
+  },
+  {
+   "value": "）：共 ",
+   "kind": "single",
+   "count": 1,
+   "first": 49962
+  },
+  {
+   "value": "行数未知",
+   "kind": "single",
+   "count": 1,
+   "first": 50485
+  },
+  {
+   "value": "：正常。",
+   "kind": "single",
+   "count": 1,
+   "first": 58859
+  },
+  {
+   "value": "参数 ",
+   "kind": "single",
+   "count": 1,
+   "first": 2073
+  },
+  {
+   "value": " 行（",
+   "kind": "single",
+   "count": 1,
+   "first": 27908
+  },
+  {
+   "value": " 行）",
+   "kind": "single",
+   "count": 1,
+   "first": 30072
+  },
+  {
+   "value": "连接 ",
+   "kind": "single",
+   "count": 6,
+   "first": 35830
+  },
+  {
+   "value": "索引（",
+   "kind": "single",
+   "count": 2,
+   "first": 39062
+  },
+  {
+   "value": "外键（",
+   "kind": "single",
+   "count": 2,
+   "first": 39680
+  },
+  {
+   "value": " 张表",
+   "kind": "single",
+   "count": 1,
+   "first": 49987
+  },
+  {
+   "value": "表名",
+   "kind": "single",
+   "count": 1,
+   "first": 13547
+  },
+  {
+   "value": "主键",
+   "kind": "single",
+   "count": 1,
+   "first": 14786
+  },
+  {
+   "value": "非空",
+   "kind": "single",
+   "count": 1,
+   "first": 14840
+  },
+  {
+   "value": "共 ",
+   "kind": "single",
+   "count": 2,
+   "first": 23933
+  },
+  {
+   "value": "只读",
+   "kind": "single",
+   "count": 2,
+   "first": 24344
+  },
+  {
+   "value": "：\n",
+   "kind": "single",
+   "count": 1,
+   "first": 27986
+  },
+  {
+   "value": " 行",
+   "kind": "single",
+   "count": 3,
+   "first": 28241
+  },
+  {
+   "value": "表 ",
+   "kind": "single",
+   "count": 1,
+   "first": 38710
+  },
+  {
+   "value": "）：",
+   "kind": "single",
+   "count": 4,
+   "first": 39087
+  },
+  {
+   "value": "）。",
+   "kind": "single",
+   "count": 1,
+   "first": 43738
+  },
+  {
+   "value": "约 ",
+   "kind": "single",
+   "count": 1,
+   "first": 50428
+  },
+  {
+   "value": "开（",
+   "kind": "single",
+   "count": 1,
+   "first": 60017
+  },
+  {
+   "value": "（",
+   "kind": "single",
+   "count": 7,
+   "first": 15046
+  },
+  {
+   "value": "，",
+   "kind": "single",
+   "count": 3,
+   "first": 15063
+  },
+  {
+   "value": "）",
+   "kind": "single",
+   "count": 8,
+   "first": 15070
+  },
+  {
+   "value": "、",
+   "kind": "single",
+   "count": 1,
+   "first": 24930
+  },
+  {
+   "value": "。",
+   "kind": "single",
+   "count": 2,
+   "first": 35168
+  },
+  {
+   "value": "：",
+   "kind": "single",
+   "count": 1,
+   "first": 50706
+  },
+  {
+   "value": "关",
+   "kind": "single",
+   "count": 3,
+   "first": 59513
+  },
+  {
+   "value": "开",
+   "kind": "single",
+   "count": 1,
+   "first": 59623
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+import fs from "node:fs";
+const src = fs.readFileSync(process.argv[2] + "/lib/client.js", "utf8");
+const stringsBlock = src.slice(src.indexOf("const STRINGS = {"), src.indexOf("\n    };\n\n    // Russian localization overlay"));
+const ruBlock = src.slice(src.indexOf("    const RU = {"), src.indexOf("\n    };\n\n    function textFor"));
+const keys = (block) => [...block.matchAll(/^      ([A-Za-z_$][\w$]*):/gm)].map((m) => m[1]);
+const sk = keys(stringsBlock), rk = keys(ruBlock);
+console.log("STRINGS keys=" + sk.length + " RU keys=" + rk.length);
+console.log("missing in RU: " + sk.filter((k) => !rk.includes(k)).join(","));
+console.log("extra in RU: " + rk.filter((k) => !sk.includes(k)).join(","));
+const ruJson = JSON.parse(fs.readFileSync(process.argv[2] + "/locale/ru.json", "utf8"));
+console.log("locale/ru.json: title=" + ruJson.meta.title + " detail=" + ruJson.meta.detail + " exists=" + fs.existsSync(process.argv[2] + "/" + ruJson.meta.detail));
